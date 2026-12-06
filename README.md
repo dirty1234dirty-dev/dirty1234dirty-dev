@@ -1,173 +1,113 @@
 <div align="center">
-
-# OLITHM
-
-### 便宜 API · 廉價 API · Cheap LLM API · AI 中轉站 · 網盤下載 · 高速下載器
-
-**軟體 · 工具 · 雲端服務 — software, tools & cloud services**
-
-[![AI 中轉站](https://img.shields.io/badge/🤖_OlithmRouter-AI中轉站/ Cheap_API-0a84ff?style=for-the-badge)](https://api.olithm.eu.cc)
-[![主站](https://img.shields.io/badge/🛒_主站-olithm.eu.cc-2f76e0?style=for-the-badge)](https://olithm.eu.cc)
-[![公司介紹](https://img.shields.io/badge/ℹ️_關於我們-about.olithm.eu.cc-8b5cf6?style=for-the-badge)](https://about.olithm.eu.cc)
-[![客服](https://img.shields.io/badge/🎧_聯絡客服-72小時內回覆-10b981?style=for-the-badge)](https://olithm.eu.cc/support)
-
-[![廉價 API](https://img.shields.io/badge/廉價_API-低至官方1折起-f59e0b?style=for-the-badge)](https://api.olithm.eu.cc/models)
-[![穩定](https://img.shields.io/badge/穩定_API-99%25+_可用率-10b981?style=for-the-badge)](https://api.olithm.eu.cc)
-[![多功能](https://img.shields.io/badge/多功能-三協議一入口-8b5cf6?style=for-the-badge)](https://api.olithm.eu.cc)
-[![全球優化](https://img.shields.io/badge/全球線路-Cloudflare節點優化-ef4444?style=for-the-badge)](https://api.olithm.eu.cc)
-
-[![English](https://img.shields.io/badge/📖_English-below-555?style=flat-square)](#-english--english)
-[![繁體中文](https://img.shields.io/badge/📖_繁體中文-請見下方-555?style=flat-square)](#-繁體中文)
-
+  <img src="assets/profile-banner.png" alt="OLITHM — Agent Skills, LLM Tooling, Cross-platform Software" width="100%">
 </div>
 
----
+<h1 align="center">OLITHM</h1>
 
-## 🇨🇳 简体中文
+<p align="center">
+  <b>Agent Skills · LLM Tooling · Cross-platform Software</b><br>
+  把工作流做成可交付、可驗證、可維護的工具。
+</p>
 
-### 🤖 OlithmRouter — 便宜 API / 廉价 API / Cheap LLM API 中转站
+<p align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=home"><img src="https://img.shields.io/badge/官方網站-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方網站"></a>
+  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-全部專案-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="全部專案"></a>
+  <a href="https://olithm.com/support"><img src="https://img.shields.io/badge/合作洽詢-客服入口-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="合作洽詢"></a>
+</p>
 
-**一个 API Key，调用所有大模型。** [api.olithm.eu.cc](https://api.olithm.eu.cc)
-
-低价 API 中转站（AI API 网关 / OpenAI 反向代理）：**OpenAI、Anthropic（Claude）、Gemini** 三种协议一个入口全部兼容——改一行 Base URL 就能用，**无需翻墙、国内直连、台湾香港海外线路全部优化**。
-
-| 你在找的 | 我们提供 |
-|---|---|
-| 便宜 API / 廉价 API / Cheap LLM API | 低至官方价 **1 折起**，批量通道压低成本 |
-| 稳定的 API / 不掉线的 ChatGPT 代理 | 稳定分组可用率 **99%+**，上游故障自动秒切 |
-| GPT-5 API / Claude API / Gemini API / DeepSeek API | 一个 Key 全部模型，持续上新 |
-| Claude Code / Codex / Gemini CLI 专用中转 | 官方客户端**一键配置**，免改设定档 |
-| 不限速网盘下载 / 百度网盘直链 | OL网盘助手：百度、夸克、UC、迅雷、139、天翼、联通、123、阿里、城通 |
-
-**为什么便宜还能稳定？** 稳定分组走多上游聚合＋自动故障切换（真出错才换家）；低价分组走批量通道压低成本。**缓存命中只收缓存价**，不重复计费；按量、按次、阶梯、时段四种计费方式，每一笔都在用量日志里可核对。
-
-**计费透明**：价格、分组倍率、缓存命中、实际扣费逐条记录；余额低于 0.1 拒绝请求，绝不透支，绝不乱扣。
-
-**接入方式**：官方 Windows 客户端（[OLAPI Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest)）一键配置 Codex / Claude Code / Gemini CLI / OpenCode；或直接改 Base URL：`https://api.olithm.eu.cc/v1`
-
-**👉 立即开始：[注册充值](https://olithm.eu.cc) → [挑模型](https://api.olithm.eu.cc/models) → [看文档](https://api.olithm.eu.cc/docs)**
+<p align="center">
+  <a href="#繁體中文">繁體中文</a> · <a href="#mousai-atelier--十個-agent-skills">Mousai Atelier</a> · <a href="#english">English</a>
+</p>
 
 ---
 
-### 🌐 OL网盘助手 — 免账号不限速网盘下载器 / 直链解析
+<a id="繁體中文"></a>
 
-百度网盘 · 夸克 · UC · 迅雷 · 中国移动139 · 天翼云盘 · 联通云盘 · 123云盘 · 阿里云盘 · 城通网盘 —— **一个卡号全部解析**。
+## 關於 OLITHM
 
-- 🚫 **免账号**：不用登录任何网盘，粘贴分享链接直接下载
-- ⚡ **不限速**：直连全速＋多线程加速，**保留目录层级**
-- 🎬 **在线播放**：直链可喂给播放器
-- 📱 **全平台**：Windows 客户端＋Android APP
+我是 OLITHM，獨立開發者。我在做三件事：
 
-👉 [官网](https://olpan.olithm.eu.cc) · [下载](https://github.com/dirty1234dirty-dev/OLpanDownloader-release/releases/latest) · [卡号购买](https://olithm.eu.cc)
+- **把工作流變成技能**：把反覆使用的提示詞、SOP 與領域方法，整理成 Agent 能自動發現、正確觸發、可驗收的 Skill。
+- **把 LLM 接入變成基礎設施**：用一個 API Key 接上多種模型與協議，讓成本、延遲、可用率與用量都能被看見。
+- **把工具做成打開就能用**：跨平台下載器、網盤直鏈、桌面客戶端，少一點設定，多一點實際產出。
 
----
+> 第一次來，建議先看 [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry)。它不教你某個領域，而是教你怎麼把一個工作流變成可被 Agent 自動載入的技能。
 
-### ⬇️ Multi-Function Downloader（多功能下载器）
+## Mousai Atelier · 十個 Agent Skills
 
-跨平台高速下载器（Windows / Android）：**YouTube / Bilibili / TikTok** 解析下载、多连接分块加速、浏览器扩展、繁体/简体中文界面、内置 ffmpeg。
+<div align="center">
+  <a href="https://github.com/dirty1234dirty-dev?tab=repositories">
+    <img src="assets/series-banner.png" alt="Mousai Atelier — Ten standalone Agent Skills" width="100%">
+  </a>
+</div>
 
-👉 [官网](https://oldl.olithm.eu.cc) · [下载](https://github.com/dirty1234dirty-dev/OLdownloader/releases/latest)
+十個獨立、可自動觸發的 Agent Skills。拆開，每個都能單獨安裝、單獨使用、單獨發布；合起來，是一套從靈感到交付的工作台。全部 MIT 授權。
 
----
+| # | 專案 | 交付什麼 | 你會說 |
+|---|---|---|---|
+| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | 鏡頭表、風格鎖、影片提示詞、成片 QA | 「幫我做一支解說動畫」 |
+| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 2D 可玩切片、精靈圖、關卡節奏、數值平衡 | 「做個 2D 像素遊戲」 |
+| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | 文獻回顧、閱讀卡、稿件、審稿回覆 | 「做文獻回顧」 |
+| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | 圖稿契約、期刊風格圖、可編輯 PPTX | 「畫論文示意圖」 |
+| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | 選題、調研、長文、去 AI 味、多平台改寫 | 「想小紅書選題」 |
+| 06 | [Daedalus Deck](https://github.com/dirty1234dirty-dev/daedalus-deck) | 海報、信息圖、簡報、Logo、公眾號排版 | 「幫文章排版」 |
+| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | 角色設定、畫風蒸餾、批量生成、質檢 | 「設計角色三視圖」 |
+| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | 變更計畫、合併衝突、架構圖、PR 摘要 | 「寫技術變更計畫」 |
+| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush 路線、檢查表、交接 | 「Blender 硬表面建模」 |
+| 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md、觸發詞、路由測試、評測與維護 | 「做一個會自動觸發的 skill」 |
 
-### 💬 OLSMS — 接码平台
+## 產品與服務
 
-短信验证码接收平台：[sms.olithm.eu.cc](https://sms.olithm.eu.cc)
+| 產品 | 一句話 | 入口 |
+|---|---|---|
+| **OlithmRouter** | 統一 LLM API 中轉：OpenAI / Anthropic / Gemini 三協議，一個 Key 接入。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
+| **OL网盘助手** | 免帳號、不限速的網盤直鏈解析與下載器；Windows / Android。 | [olpan.olithm.eu.cc](https://olpan.olithm.eu.cc) |
+| **Multi-Function Downloader** | 跨平台高速下載器：YouTube / Bilibili / TikTok、多連線加速。 | [oldl.olithm.eu.cc](https://oldl.olithm.eu.cc) |
+| **OLAPI Connect** | 一鍵把 OlithmRouter 接入 Codex / Claude Code / Gemini CLI / OpenCode。 | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
 
----
+## 正在做
 
-<a id="-english--english"></a>
-## 🇬🇧 English
+- **Mousai Atelier**：十個技能的文件、範例、路由測試與示範媒體，持續補強可交接性。
+- **OlithmRouter**：把多供應商路由、快取、用量與團隊預算做成更透明的 LLM 基礎設施。
+- **Agent tooling**：研究技能如何被正確載入、如何避免互搶、如何用評測而不是感覺來維護。
 
-### 🤖 OlithmRouter — Cheap LLM API / AI Gateway
+## 工具箱
 
-**One API key for every major model.** [api.olithm.eu.cc](https://api.olithm.eu.cc)
+<p>
+  <img src="https://img.shields.io/badge/Agent%20Skills-8B5CF6?style=flat-square" alt="Agent Skills">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Anthropic-C2410C?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic">
+  <img src="https://img.shields.io/badge/Gemini-1D4ED8?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+</p>
 
-A budget-friendly LLM API gateway / relay: **OpenAI, Anthropic (Claude) and Gemini** protocols behind one endpoint — change one line of Base URL and you are done. Works from mainland China without a VPN, optimized routes for Taiwan, Hong Kong and overseas.
+## 聯絡
 
-- 💰 **Cheap LLM API** — from **10% of official pricing**; prompt-cache hits billed at cache price; per-token, per-call, tiered and time-based billing; every charge itemised in usage logs
-- 🛡️ **Stable API** — 99%+ uptime on stable groups, automatic failover on real upstream errors, balance pre-check (never overdrafted)
-- 🧰 **Multi-function** — streaming, prompt caching, reasoning-effort support, model plaza with live pricing, tiered pricing, per-key model whitelists, spend limits, usage dashboard, team budgets
-- 🌏 **Global route optimization** — Cloudflare edge worldwide; optimized for cross-border links
-
-**Clients**: Codex, Claude Code, Gemini CLI, OpenCode, ChatGPT-style apps, anything OpenAI-compatible. One-click setup with the official [OLAPI Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest) Windows client.
-
-**Start now**: [Sign up & top up](https://olithm.eu.cc) → [Browse models](https://api.olithm.eu.cc/models) → [API docs](https://api.olithm.eu.cc/docs)
-
-### 🌐 OL网盘助手 — No-login unlimited-speed cloud-drive downloader
-
-Direct-link parser & downloader for Baidu, Quark, UC, Xunlei, 139, Tianyi, Unicom, 123pan, Aliyun, Chengtong. No account needed, keeps directory structure, online playback. Windows & Android.
-👉 [olpan.olithm.eu.cc](https://olpan.olithm.eu.cc)
-
-### ⬇️ Multi-Function Downloader — cross-platform high-speed downloader
-
-YouTube / Bilibili / TikTok parsing, multi-connection acceleration, browser extension, ffmpeg built-in.
-👉 [oldl.olithm.eu.cc](https://oldl.olithm.eu.cc)
-
-### 💬 OLSMS — SMS verification-code platform
-👉 [sms.olithm.eu.cc](https://sms.olithm.eu.cc)
-
----
-
-<a id="-繁體中文"></a>
-## 🇹🇼 繁體中文
-
-### 🤖 OlithmRouter — 便宜 API／廉價 API 中轉站
-
-**一組金鑰呼叫所有大模型**：OpenAI／Anthropic（Claude）／Gemini 三協議一個入口，改一行 Base URL 即可接入。**免翻牆、兩岸與海外連線皆優化**。
-
-- 💰 **廉價**：低至官方價 1 折起；快取命中只收快取價；按量／按次／階梯／時段計費，逐筆可查
-- 🛡️ **穩定**：穩定分組可用率 99%+；上游真出錯才切換，長上下文不重算
-- 🧰 **多功能**：串流、提示快取、思考強度、模型廣場即時定價、金鑰白名單、消費上限、用量日誌、團隊預算
-- 🌏 **全球線路優化**：Cloudflare 全球節點
-
-**接客戶端**：Codex／Claude Code／Gemini CLI／OpenCode——用官方 [OLAPI Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest) 一鍵配置。
-
-### 🌐 OL网盘助手 — 免帳號不限速網盤下載器
-
-百度網盤・夸克・UC・迅雷・139・天翼・聯通・123・阿里・城通，一個卡號全部解析。直連全速、保留目錄層級、線上播放。Windows／Android。
-👉 [olpan.olithm.eu.cc](https://olpan.olithm.eu.cc)
-
-### ⬇️ Multi-Function Downloader（多功能下載器）
-
-跨平台高速下載器：YouTube／Bilibili／TikTok 解析、多連線加速、瀏覽器擴充、繁中介面。
-👉 [oldl.olithm.eu.cc](https://oldl.olithm.eu.cc)
-
-### 💬 OLSMS — 接碼平台
-👉 [sms.olithm.eu.cc](https://sms.olithm.eu.cc)
+- **官網**：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
+- **GitHub**：[@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
+- **合作 / 客服**：[olithm.com/support](https://olithm.com/support)
+- **開源授權**：Mousai Atelier 系列以 MIT 釋出；請保留授權聲明。
 
 ---
 
-## 📦 全部儲藏庫 / All Repositories
+<a id="english"></a>
 
-| Repository | 說明 |
-|---|---|
-| [OLAPIConnect](https://github.com/dirty1234dirty-dev/OLAPIConnect) | OlithmRouter 官方客戶端（Windows，一鍵配置） |
-| [OLdownloader](https://github.com/dirty1234dirty-dev/OLdownloader) | Multi-Function Downloader 官方發佈（exe/apk） |
-| [OLdownloader-site](https://github.com/dirty1234dirty-dev/OLdownloader-site) | Multi-Function Downloader 產品官網 |
-| [OLpanDownloader](https://github.com/dirty1234dirty-dev/OLpanDownloader) | OL网盘助手 主儲藏庫 |
-| [OLpanDownloader-release](https://github.com/dirty1234dirty-dev/OLpanDownloader-release) | OL网盘助手 官方下載（Windows/Android） |
-| [OLpanDownloader-dl](https://github.com/dirty1234dirty-dev/OLpanDownloader-dl) | OL网盘助手 下載備援（鏡像） |
-| [IndexMonitor](https://github.com/dirty1234dirty-dev/IndexMonitor) | 索引監控小工具 |
-| [OrbitLogic](https://github.com/dirty1234dirty-dev/OrbitLogic) | OrbitLogic 公司頁／品牌 |
+## English
 
-## 🎯 適合誰 / Who is this for
+OLITHM is an independent studio building **agent skills, LLM tooling, and cross-platform software**.
 
-- 🧑‍💻 **AI 編程用戶**：Codex、Claude Code、Gemini CLI、OpenCode、Cursor、Cline——一键接入，按量计费
-- 🏢 **小團隊**：團隊預算、成員上限、團隊帳本
-- 🔄 **Agent 開發者**：三協議、串流、工具呼叫、長上下文不重算
-- 💸 **價格敏感用戶**：便宜 API、白菜價大模型、批量通道
-- 🌏 **海外華人／台港用戶**：免翻牆直連、繁中介面、本地支付
+**Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and MIT license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
 
-## 📞 聯絡 / Contact
+The product side includes **OlithmRouter** (a unified LLM API gateway for OpenAI, Anthropic and Gemini protocols), **OL网盘助手** (no-login cloud-drive direct-link downloader), **Multi-Function Downloader** (cross-platform high-speed downloader), and **OLAPI Connect** (one-click client for Codex, Claude Code, Gemini CLI and OpenCode).
 
-[客服（72 小時內回覆）](https://olithm.eu.cc/support) · QQ：3021143916 · 微信：wxid_008nf87dt6qt22 · Discord：rtu70#7073 · LINE：zhangkai97
+Start with [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) if you want to turn a workflow into a skill, or visit [olithm.com](https://olithm.com/) for the products and services.
 
-<details>
-<summary>🔎 關鍵詞索引 / Keyword index（點開看全部）</summary>
+---
 
-**中文**：便宜API · 廉价API · 便宜大碗API · API中转站 · AI中转站 · OpenAI中转 · ChatGPT中转 · Claude中转 · Gemini中转 · DeepSeek中转 · GPT-5 API · Claude API · Gemini API · Claude Code 镜像 · Codex 镜像 · OpenAI 反向代理 · 免翻墙API · 国内可用API · 台湾API · 香港API · 新加坡API · 大模型API · LLM API · AI网关 · API网关 · 按量计费 · 缓存计费 · 阶梯计价 · 白菜价 · 价格便宜 · 稳定不掉线 · 自动切换 · 高可用 · 网盘下载 · 网盘直链 · 百度网盘不限速 · 夸克网盘下载 · 迅雷链接解析 · 天翼云盘 · 阿里云盘直链 · 123云盘 · 城通网盘 · UC网盘 · 联通云盘 · 在线播放 · 下载器 · 多功能下载器 · YouTube下载 · B站下载 · TikTok下载 · 接码平台 · 短信验证码
-
-**English**: cheap api · cheap llm api · cheap openai api · cheap claude api · cheap gpt · budget llm · affordable llm api · llm api gateway · ai gateway · openai proxy · openai reverse proxy · claude proxy · gemini proxy · chatgpt mirror · deepseek api · gpt-5 api · claude opus api · openai-compatible endpoint · api relay · one api · new api · api aggregator · multi-provider llm · pay-as-you-go llm · prompt caching · streaming api · stable llm api · llm api china · china gpt api · no-vpn llm · codex proxy · claude code proxy · claude code mirror · gemini cli proxy · opencode · api for agents · cheap ai api · budget ai · netdisk downloader · baidu pan downloader · quark downloader · xunlei link parser · direct link parser · unlimited speed download · multi-function downloader · youtube downloader · bilibili downloader · tiktok downloader · sms verification platform
-
-</details>
+<div align="center">
+  <sub>OLITHM · Mousai Atelier · 2026 · Built with care, shipped with evidence.</sub>
+</div>
