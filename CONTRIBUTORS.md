@@ -2,9 +2,10 @@
   <h1>貢獻者牆 · Contributors Wall</h1>
   <p><b>OLITHM · Mousai Atelier</b></p>
   <p>1 位貢獻者 · 15 個公開倉庫 · 112 次提交</p>
+  <p><sub>統計時間：2026-12-06 09:58 UTC</sub></p>
 </div>
 
-> 這面牆彙整 15 個公開倉庫的開發者。每個專案 README 的 contrib.rocks 牆會即時反映最新貢獻者；本頁由維護者定期重新生成。
+> 這面牆彙整 15 個公開倉庫的開發者。每個專案 README 的 contrib.rocks 牆會即時反映最新貢獻者；本頁由維護者定期重新生成。統計來自 GitHub Contributors API，可能因快取而略有延遲。
 
 > **目前只有維護者一位貢獻者。** 第一個外部貢獻者會出現在這面牆上；從 [CONTRIBUTING.md](CONTRIBUTING.md) 開始，任何文件修正、範例或可重現的錯誤回報都算貢獻。
 
