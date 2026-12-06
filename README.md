@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=home"><img src="https://img.shields.io/badge/官方網站-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方網站"></a>
   <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-全部專案-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="全部專案"></a>
-  <a href="https://olithm.com/support"><img src="https://img.shields.io/badge/合作洽詢-客服入口-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="合作洽詢"></a>
+  <a href="https://www.olithm.com/support"><img src="https://img.shields.io/badge/合作洽詢-客服入口-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="合作洽詢"></a>
 </p>
 
 <p align="center">
@@ -61,8 +61,8 @@
 | 產品 | 一句話 | 入口 |
 |---|---|---|
 | **OlithmRouter** | 統一 LLM API 中轉：OpenAI / Anthropic / Gemini 三協議，一個 Key 接入。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
-| **OL网盘助手** | 免帳號、不限速的網盤直鏈解析與下載器；Windows / Android。 | [olpan.olithm.eu.cc](https://olpan.olithm.eu.cc) |
-| **Multi-Function Downloader** | 跨平台高速下載器：YouTube / Bilibili / TikTok、多連線加速。 | [oldl.olithm.eu.cc](https://oldl.olithm.eu.cc) |
+| **OL网盘助手** | 免帳號、不限速的網盤直鏈解析與下載器；Windows / Android。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=olpan) |
+| **Multi-Function Downloader** | 跨平台高速下載器：YouTube / Bilibili / TikTok、多連線加速。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=downloader) |
 | **OLAPI Connect** | 一鍵把 OlithmRouter 接入 Codex / Claude Code / Gemini CLI / OpenCode。 | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
 
 ## 正在做
@@ -89,7 +89,7 @@
 
 - **官網**：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
 - **GitHub**：[@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
-- **合作 / 客服**：[olithm.com/support](https://olithm.com/support)
+- **合作 / 客服**：[www.olithm.com/support](https://www.olithm.com/support)
 - **開源授權**：Mousai Atelier 系列以 MIT 釋出；請保留授權聲明。
 
 ---
