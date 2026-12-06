@@ -176,6 +176,17 @@ If these projects save you time, star them, share them with someone who needs th
 - **Open-source license**: Mousai Atelier is released under MIT; keep the license notice.
 
 
+## Star history
+
+<p align="center">
+  <a href="https://star-history.com/#dirty1234dirty-dev/dirty1234dirty-dev&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dirty1234dirty-dev/dirty1234dirty-dev&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=dirty1234dirty-dev/dirty1234dirty-dev&type=Date" alt="Star history of dirty1234dirty-dev" width="600">
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary>🔎 關鍵詞索引 / Keyword index（點開展開 · for search engines）</summary>
 
