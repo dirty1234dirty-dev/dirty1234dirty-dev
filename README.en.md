@@ -15,7 +15,7 @@
   <a href="https://www.olithm.com/support"><img src="https://img.shields.io/badge/support-contact-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="Support"></a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
+<p align="center"><b>English</b> · <a href="README.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">
