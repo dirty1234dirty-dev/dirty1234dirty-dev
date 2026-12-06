@@ -17,6 +17,15 @@
 
 <p align="center"><b>English</b> · <a href="README.md">繁體中文</a></p>
 
+<!-- community-badges:start -->
+<p align="center">
+  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/public%20repos-15-0D1117?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="CONTRIBUTORS.md"><img alt="Contributors wall" src="https://img.shields.io/badge/contributors-wall-8B5CF6?style=flat-square"></a>
+  <a href="https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=dirty1234dirty-dev"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+</p>
+<!-- community-badges:end -->
+
 ---
 
 <a id="olithmrouter"></a>
@@ -137,6 +146,27 @@ Ten independent, auto-triggering Agent Skills. Separately, each one installs, ru
   <img src="https://img.shields.io/badge/Anthropic-C2410C?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic">
   <img src="https://img.shields.io/badge/Gemini-1D4ED8?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
 </p>
+
+<!-- community:start -->
+## Contributors and sponsorship
+
+<p align="center">
+  <a href="CONTRIBUTORS.md">
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/dirty1234dirty-dev&max=100&columns=16" alt="OLITHM series contributors" />
+  </a>
+</p>
+
+The [series contributors wall](CONTRIBUTORS.md) aggregates developers across all 15 public repositories. Every project README also carries its own live contrib.rocks wall.
+
+- [Contributing](CONTRIBUTING.md): fix links, improve layout, add English copy, report documentation bugs
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional, welcoming, and workable
+- [Security policy](SECURITY.md): report sensitive issues privately
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, request a custom skill
+- [Sponsorship options](SPONSORS.md): individual and company sponsorship
+- [Discussions](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions): ask questions, share work, vote on the roadmap
+
+If these projects save you time, star them, share them with someone who needs them, or support maintenance through [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=dirty1234dirty-dev).
+<!-- community:end -->
 
 ## Contact
 
