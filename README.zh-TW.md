@@ -97,7 +97,7 @@ export GEMINI_API_KEY="sk-..."
 
 - **把工作流變成技能**：把反覆使用的提示詞、SOP 與領域方法，整理成 Agent 能自動發現、正確觸發、可驗收的 Skill。
 - **把 LLM 接入變成基礎設施**：用一個 API Key 接上多種模型與協議，讓成本、延遲、可用率與用量都能被看見。
-- **把工具做成打開就能用**：跨平台下載器、網盤直鏈、桌面客戶端，少一點設定，多一點實際產出。
+- **把工具做成打開就能用**：桌面客戶端與開發者工具，少一點設定，多一點實際產出。
 
 > 第一次來，建議先看 [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry)。它不教你某個領域，而是教你怎麼把一個工作流變成可被 Agent 自動載入的技能。
 
@@ -193,7 +193,7 @@ OLITHM is an independent studio building **agent skills, LLM tooling, and cross-
 
 **Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and MIT license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
 
-The product side includes **OlithmRouter** (a unified LLM API gateway for OpenAI, Anthropic and Gemini protocols), **OL网盘助手** (no-login cloud-drive direct-link downloader), **Multi-Function Downloader** (cross-platform high-speed downloader), and **OLAPI Connect** (one-click client for Codex, Claude Code, Gemini CLI and OpenCode).
+The product side includes **OlithmRouter** (a unified LLM API gateway for OpenAI, Anthropic and Gemini protocols) and **OlithmRouter Connect** (a one-click Windows client for Codex, Claude Code, Gemini CLI and OpenCode).
 
 Start with [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) if you want to turn a workflow into a skill, or visit [olithm.com](https://olithm.com/) for the products and services.
 

@@ -91,7 +91,7 @@ I am OLITHM, an independent developer. I work on three things:
 
 - **Turning workflows into skills** — packaging repeated prompts, SOPs, and domain methods into Agent Skills that are discoverable, correctly triggered, and reviewable.
 - **Making LLM access infrastructure** — connecting multiple models and protocols through one API key, with cost, latency, availability, and usage visible.
-- **Making tools that open and work** — cross-platform downloaders, cloud-drive direct links, and desktop clients with less setup and more output.
+- **Making tools that open and work** — desktop clients and developer tools with less setup and more output.
 
 > New here? Start with [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry). It does not teach a domain; it teaches you how to turn a workflow into a skill your agent can load automatically.
 
