@@ -23,10 +23,10 @@
 
 <!-- community-badges:start -->
 <p align="center">
-  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/public%20repos-15-0D1117?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/public%20repos-16-0D1117?style=flat-square&logo=github&logoColor=white"></a>
   <a href="CONTRIBUTORS.md"><img alt="Contributors wall" src="https://img.shields.io/badge/contributors-wall-8B5CF6?style=flat-square"></a>
   <a href="https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions"><img alt="Discussions" src="https://img.shields.io/badge/discussions-open-4F9DFF?style=flat-square&logo=github"></a>
-  <a href="https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=dirty1234dirty-dev"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
+  <a href="https://www.olithm.com/me"><img alt="Sponsor OLITHM" src="https://img.shields.io/badge/sponsor-OLITHM-8B5CF6?style=flat-square"></a>
 </p>
 <!-- community-badges:end -->
 
@@ -162,7 +162,7 @@ export GEMINI_API_KEY="sk-..."
   </a>
 </p>
 
-[系列貢獻牆](CONTRIBUTORS.md) 彙整 15 個公開倉庫的開發者；每個專案 README 也有自己的即時 contrib.rocks 牆。
+[系列貢獻牆](CONTRIBUTORS.md) 彙整 15 個系列與產品倉庫的開發者；每個專案 README 也有自己的即時 contrib.rocks 牆。
 
 - [參與貢獻](CONTRIBUTING.md)：修正連結、改善排版、補充英文翻譯、回報文件錯誤
 - [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業、友善、可協作
@@ -171,7 +171,7 @@ export GEMINI_API_KEY="sk-..."
 - [贊助方案](SPONSORS.md)：個人贊助、企業贊助與合作方式
 - [Discussions](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions)：提問、分享作品、投票選下一批功能
 
-如果這些專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [olithm.com](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=dirty1234dirty-dev) 支持後續維護。
+如果這些專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
 <!-- community:end -->
 
 ## 聯絡

@@ -4,8 +4,9 @@ OLITHM 是獨立工作室，長期維護 Mousai Atelier 技能系列、OlithmRou
 
 ## 個人贊助
 
+- [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj)：一次性小額支持，不需要註冊 OLITHM 帳號。
+- [olithm.com/me](https://www.olithm.com/me)：在帳戶內充值，額度可同時用於 OlithmRouter 中轉，充值本身也視為贊助。
 - 使用倉庫右上角的 **Sponsor** 按鈕。
-- 或透過 [olithm.com](https://olithm.com/?utm_source=github&utm_medium=funding&utm_campaign=dirty1234dirty-dev) 支持。
 - 歡迎附上你想支持的專案；我們會優先補強對應文件與範例。
 
 ## 企業贊助與合作
@@ -30,4 +31,4 @@ OLITHM 是獨立工作室，長期維護 Mousai Atelier 技能系列、OlithmRou
 
 ## English summary
 
-OLITHM is an independent studio maintaining the Mousai Atelier skill series, OlithmRouter, and cross-platform tools. Use the repository Sponsor button or <https://olithm.com> for individual support. For custom skills, LLM infrastructure, consulting, or brand partnerships, contact <https://www.olithm.com/support> with `SPONSOR` in the subject. Sponsorship never changes security priority or buys issue precedence.
+OLITHM is an independent studio maintaining the Mousai Atelier skill series, OlithmRouter, cross-platform tools, and Fons-Mnemosyne. Support individual work through <https://buymeacoffee.com/dirty1234dj> or top up at <https://www.olithm.com/me> — credit is usable through the OlithmRouter relay and the top-up itself counts as sponsorship. You can also use the repository Sponsor button. For custom skills, LLM infrastructure, consulting, or brand partnerships, contact <https://www.olithm.com/support> with `SPONSOR` in the subject. Sponsorship never changes security priority or buys issue precedence.
