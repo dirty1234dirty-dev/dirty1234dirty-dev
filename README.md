@@ -2,24 +2,20 @@
   <img src="assets/profile-banner.png" alt="OLITHM — Agent Skills, LLM Tooling, Cross-platform Software" width="100%">
 </div>
 
-<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a></p>
-
 <h1 align="center">OLITHM</h1>
 
 <p align="center">
   <b>Agent Skills · LLM Tooling · Cross-platform Software</b><br>
-  把工作流做成可交付、可驗證、可維護的工具。
+  Turning workflows into tools that can be delivered, verified, and maintained.
 </p>
 
 <p align="center">
-  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=home"><img src="https://img.shields.io/badge/官方網站-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方網站"></a>
-  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-全部專案-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="全部專案"></a>
-  <a href="https://www.olithm.com/support"><img src="https://img.shields.io/badge/合作洽詢-客服入口-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="合作洽詢"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=home"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/dirty1234dirty-dev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-all%20projects-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="All projects"></a>
+  <a href="https://www.olithm.com/support"><img src="https://img.shields.io/badge/support-contact-8B5CF6?style=for-the-badge&logo=discord&logoColor=white" alt="Support"></a>
 </p>
 
-<p align="center">
-  <a href="#olithmrouter">OlithmRouter</a> · <a href="#繁體中文">繁體中文</a> · <a href="#mousai-atelier--十個-agent-skills">Mousai Atelier</a> · <a href="#english">English</a>
-</p>
+<p align="center"><b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <!-- community-badges:start -->
 <p align="center">
@@ -34,36 +30,36 @@
 
 <a id="olithmrouter"></a>
 
-## OlithmRouter · 統一 LLM API 中轉站
+## OlithmRouter · Unified LLM API Gateway
 
 <div align="center">
   <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/router-hero-dark.png">
-      <img src="assets/router-hero-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
+      <img src="assets/router-hero-light.png" alt="OlithmRouter — unified LLM API gateway: one key for GPT, Claude, and Gemini" width="100%">
     </picture>
   </a>
 </div>
 
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** 是 OLITHM 自營的統一 LLM API 中轉站：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 等模型，以及生圖與語音模型。福利分組**低至官方價 0.01 倍率起**；低價與穩定渠道的主流模型常見為官方價 2–5 折。 Codex、Claude Code、Gemini CLI、OpenCode、OpenClaw、CC-Switch 等客戶端，**只改一行 Base URL** 就能接入，既有程式碼不動。
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Welfare groups go from **0.01×** the official price; mainstream models on the low-price and stable channels commonly cost 20–50% of official. Codex, Claude Code, Gemini CLI, OpenCode, OpenClaw, CC-Switch, and other clients connect by **changing one line of Base URL**; your existing code stays as it is.
 
-> **第一次使用**：[註冊帳號](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [儲值](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router)（美元計費、無最低消費、餘額不過期）→ [取得 API Key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router) → 到[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router)選分組與模型。不想手動設定，就下載 [OlithmRouter Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect) 一鍵配置。
+> **New here?** [Create an account](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) (billed in USD, no minimum spend, balance never expires) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router) → pick a group and model in the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router). Prefer not to configure by hand? Download [OlithmRouter Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect) for one-click setup.
 
-| 特點 | 說明 |
+| Highlight | What it means |
 | --- | --- |
-| **三協議，一個入口** | OpenAI `/v1`、Anthropic `/v1/messages`、Gemini `/v1beta` 在同一個域名上，網關自動互轉 |
-| **穩定分組可用率 99%+** | 多供應商輪換兜底；只有上游真出錯（斷線、報錯、總超時）才切換，首字慢不換、不丟長上下文 |
-| **模型絕不降級** | 請求直達已驗證上游，絕不靜默替換模型 |
-| **隱私保護** | API 金鑰、私鑰塊、郵箱、手機號、銀行卡、身分證號與 IP 在送往上游前換成佔位符，回覆時在網關還原 |
-| **計費透明** | 快取命中只收快取價；單價、分組倍率、實際扣費逐條寫入用量日誌，可匯出 CSV |
-| **低價與穩定雙通道** | 福利分組低至官方價 **0.01 倍率起**；低價渠道走批量通道、穩定渠道掛多家廠商，主流模型常見為官方價 2–5 折，即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) |
-| **隨充隨用** | 美元計費、無最低消費、無月費、餘額不過期；支付寶 / 微信 / 加密貨幣 / Pay by Card |
-| **團隊與金鑰治理** | 成員月度額度與超額攔截、團隊金鑰集中分發；單把金鑰可設消費上限、時間窗上限、並發上限與 IP 名單 |
+| **Three protocols, one entry point** | OpenAI `/v1`, Anthropic `/v1/messages`, and Gemini `/v1beta` on a single domain; the gateway translates between them |
+| **99%+ availability on stable groups** | Multiple providers rotate as backup; failover triggers only on real upstream errors (disconnects, error responses, total timeouts). A slow first token is not a reason to switch, so long context is never thrown away |
+| **Models are never downgraded** | Requests reach verified upstreams directly; models are never silently swapped |
+| **Privacy protection** | API keys, private key blocks, email addresses, phone numbers, bank cards, ID numbers, and IPs are replaced with placeholders before reaching the upstream and restored in the reply |
+| **Transparent billing** | Cache hits are billed at the cache price; unit price, group multiplier, and actual charge are itemised in the usage log and exportable as CSV |
+| **Low-price and stable channels** | Welfare groups go from **0.01×** the official price; low-price groups run on bulk channels and stable groups sit behind several vendors, with mainstream models commonly costing 20–50% of the official price. See the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for live prices |
+| **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
+| **Team and key governance** | Per-member monthly quotas with automatic blocking, centrally issued team keys, and per-key spending caps, time-window caps, concurrency caps, and IP lists |
 
-**常駐模型家族**：GPT-6.1（Sol / Terra / Astra）與 GPT-6.2 Astra、GPT-6 Luna、Claude Opus / Sonnet / Haiku 5.5 與 Claude Fable 5、Gemini 3 / 3.5 / 3.6 / 4 系列、Grok 4.5–4.7、DeepSeek V4 / V4.1、Kimi K3.1、GLM 5.2 / 5.3、MiniMax M3，另含生圖（Flux、GPT Image）與 TTS 模型；完整清單與即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router)。
+**Model families on the platform**: GPT-6.1 (Sol / Terra / Astra) and GPT-6.2 Astra, GPT-6 Luna, Claude Opus / Sonnet / Haiku 5.5 and Claude Fable 5, Gemini 3 / 3.5 / 3.6 / 4, Grok 4.5–4.7, DeepSeek V4 / V4.1, Kimi K3.1, GLM 5.2 / 5.3, MiniMax M3, plus image generation (Flux, GPT Image) and TTS models; see the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for the full list and live prices.
 
 ```bash
-# OpenAI 相容：Codex、OpenAI SDK 與各類相容客戶端（macOS / Linux）
+# OpenAI-compatible: Codex, OpenAI SDKs, and compatible clients (macOS / Linux)
 export OPENAI_BASE_URL="https://hk.olithm.com/v1"
 export OPENAI_API_KEY="sk-..."
 
@@ -71,37 +67,35 @@ export OPENAI_API_KEY="sk-..."
 export ANTHROPIC_BASE_URL="https://hk.olithm.com"
 export ANTHROPIC_AUTH_TOKEN="sk-..."
 
-# Gemini CLI（Gemini 原生 /v1beta）
+# Gemini CLI (native /v1beta)
 export GOOGLE_GEMINI_BASE_URL="https://hk.olithm.com/v1beta"
 export GEMINI_API_KEY="sk-..."
 ```
 
-完整接入方式（PowerShell、Python、TypeScript、Go、Java、Rust、PHP、Ruby、OpenCode、CC-Switch、OpenClaw）見 [API 文檔](https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router)。
+Full setup guides (PowerShell, Python, TypeScript, Go, Java, Rust, PHP, Ruby, OpenCode, CC-Switch, OpenClaw) are in the [API docs](https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router).
 
 <p align="center">
-  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官網"></a>
-  <a href="https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=for-the-badge" alt="模型廣場"></a>
-  <a href="https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E6%8E%A5%E5%85%A5%E6%95%99%E5%AD%B8-0A84FF?style=for-the-badge" alt="API 文檔"></a>
-  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="下載客戶端"></a>
-  <a href="https://www.olithm.com/invite"><img src="https://img.shields.io/badge/%E9%82%80%E8%AB%8B%E8%BF%94%E7%8F%BE-%E6%8E%A8%E5%BB%A3%E5%88%86%E6%88%90-8B5CF6?style=for-the-badge" alt="邀請返現"></a>
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=for-the-badge" alt="Model catalog"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/API%20docs-get%20started-0A84FF?style=for-the-badge" alt="API docs"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img src="https://img.shields.io/badge/Windows%20client-one--click%20setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download client"></a>
+  <a href="https://www.olithm.com/invite"><img src="https://img.shields.io/badge/referrals-cashback-8B5CF6?style=for-the-badge" alt="Invite and earn"></a>
 </p>
 
 ---
 
 
-<a id="繁體中文"></a>
+## About OLITHM
 
-## 關於 OLITHM
+I am OLITHM, an independent developer. I work on three things:
 
-我是 OLITHM，獨立開發者。我在做三件事：
+- **Turning workflows into skills** — packaging repeated prompts, SOPs, and domain methods into Agent Skills that are discoverable, correctly triggered, and reviewable.
+- **Making LLM access infrastructure** — connecting multiple models and protocols through one API key, with cost, latency, availability, and usage visible.
+- **Making tools that open and work** — cross-platform downloaders, cloud-drive direct links, and desktop clients with less setup and more output.
 
-- **把工作流變成技能**：把反覆使用的提示詞、SOP 與領域方法，整理成 Agent 能自動發現、正確觸發、可驗收的 Skill。
-- **把 LLM 接入變成基礎設施**：用一個 API Key 接上多種模型與協議，讓成本、延遲、可用率與用量都能被看見。
-- **把工具做成打開就能用**：跨平台下載器、網盤直鏈、桌面客戶端，少一點設定，多一點實際產出。
+> New here? Start with [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry). It does not teach a domain; it teaches you how to turn a workflow into a skill your agent can load automatically.
 
-> 第一次來，建議先看 [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry)。它不教你某個領域，而是教你怎麼把一個工作流變成可被 Agent 自動載入的技能。
-
-## Mousai Atelier · 十個 Agent Skills
+## Mousai Atelier · Ten Agent Skills
 
 <div align="center">
   <a href="https://github.com/dirty1234dirty-dev?tab=repositories">
@@ -109,35 +103,35 @@ export GEMINI_API_KEY="sk-..."
   </a>
 </div>
 
-十個獨立、可自動觸發的 Agent Skills。拆開，每個都能單獨安裝、單獨使用、單獨發布；合起來，是一套從靈感到交付的工作台。全部 MIT 授權。
+Ten independent, auto-triggering Agent Skills. Separately, each one installs, runs, and ships on its own. Together, they form a workbench from idea to delivery. All ten are MIT-licensed.
 
-| # | 專案 | 交付什麼 | 你會說 |
+| # | Project | What it delivers | You might say |
 |---|---|---|---|
-| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | 鏡頭表、風格鎖、影片提示詞、成片 QA | 「幫我做一支解說動畫」 |
-| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 2D 可玩切片、精靈圖、關卡節奏、數值平衡 | 「做個 2D 像素遊戲」 |
-| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | 文獻回顧、閱讀卡、稿件、審稿回覆 | 「做文獻回顧」 |
-| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | 圖稿契約、期刊風格圖、可編輯 PPTX | 「畫論文示意圖」 |
-| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | 選題、調研、長文、去 AI 味、多平台改寫 | 「想小紅書選題」 |
-| 06 | [Daedalus Deck](https://github.com/dirty1234dirty-dev/daedalus-deck) | 海報、信息圖、簡報、Logo、公眾號排版 | 「幫文章排版」 |
-| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | 角色設定、畫風蒸餾、批量生成、質檢 | 「設計角色三視圖」 |
-| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | 變更計畫、合併衝突、架構圖、PR 摘要 | 「寫技術變更計畫」 |
-| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush 路線、檢查表、交接 | 「Blender 硬表面建模」 |
-| 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md、觸發詞、路由測試、評測與維護 | 「做一個會自動觸發的 skill」 |
+| 01 | [Aeolus Reel](https://github.com/dirty1234dirty-dev/aeolus-reel) | Shot tables, style locks, video prompts, edit QA | “Make an explainer animation” |
+| 02 | [Ares Tileforge](https://github.com/dirty1234dirty-dev/ares-tileforge) | 2D playable slice, sprites, level pacing, balance | “Build a 2D pixel game” |
+| 03 | [Clio Codex](https://github.com/dirty1234dirty-dev/clio-codex) | Literature review, reading cards, drafts, review replies | “Do a literature review” |
+| 04 | [Theia Figure](https://github.com/dirty1234dirty-dev/theia-figure) | Figure contracts, journal-style figures, editable PPTX | “Draw a paper schematic” |
+| 05 | [Calliope Press](https://github.com/dirty1234dirty-dev/calliope-press) | Topics, research, long-form drafts, de-AI editing | “Give me content topics” |
+| 06 | [Daedalus Deck](https://github.com/dirty1234dirty-dev/daedalus-deck) | Posters, infographics, decks, logos, article layout | “Lay out this article” |
+| 07 | [Pygmalion Brush](https://github.com/dirty1234dirty-dev/pygmalion-brush) | Character sheets, style distillation, batch QC | “Design a character turnaround” |
+| 08 | [Hephaestus Patch](https://github.com/dirty1234dirty-dev/hephaestus-patch) | Change plans, merge triage, diagrams, PR summaries | “Write a technical change plan” |
+| 09 | [Telchine Rig](https://github.com/dirty1234dirty-dev/telchine-rig) | Blender / Maya / ZBrush routes, checklists, handoff | “Model a hard-surface mech” |
+| 10 | [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) | SKILL.md, triggers, routing tests, evaluation, maintenance | “Build an auto-triggering skill” |
 
-## 產品與服務
+## Products and services
 
-| 產品 | 一句話 | 入口 |
+| Product | One line | Entry |
 |---|---|---|
-| **OlithmRouter** | 統一 LLM API 中轉：OpenAI / Anthropic / Gemini 三協議，一個 Key 接入。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
-| **OlithmRouter Connect** | 一鍵把 OlithmRouter 接入 Codex / Claude Code / Gemini CLI / OpenCode 的 Windows 客戶端。 | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
+| **OlithmRouter** | Unified LLM API gateway: OpenAI, Anthropic, and Gemini protocols through one key. | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
+| **OlithmRouter Connect** | One-click Windows client that connects OlithmRouter to Codex, Claude Code, Gemini CLI, and OpenCode. | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
 
-## 正在做
+## Currently building
 
-- **Mousai Atelier**：十個技能的文件、範例、路由測試與示範媒體，持續補強可交接性。
-- **OlithmRouter**：把多供應商路由、快取、用量與團隊預算做成更透明的 LLM 基礎設施。
-- **Agent tooling**：研究技能如何被正確載入、如何避免互搶、如何用評測而不是感覺來維護。
+- **Mousai Atelier** — strengthening the documentation, examples, routing tests, and demo media of the ten skills so they are easier to hand off.
+- **OlithmRouter** — making multi-provider routing, caching, usage, and team budgets more transparent LLM infrastructure.
+- **Agent tooling** — studying how skills are loaded, how to prevent them from competing for the same trigger, and how to maintain them with evaluations instead of intuition.
 
-## 工具箱
+## Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Agent%20Skills-8B5CF6?style=flat-square" alt="Agent Skills">
@@ -152,50 +146,34 @@ export GEMINI_API_KEY="sk-..."
 </p>
 
 <!-- community:start -->
-## 貢獻者與贊助
+## Contributors and sponsorship
 
 <p align="center">
   <a href="CONTRIBUTORS.md">
-    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/dirty1234dirty-dev&max=100&columns=16" alt="OLITHM 系列貢獻者" />
+    <img src="https://contrib.rocks/image?repo=dirty1234dirty-dev/dirty1234dirty-dev&max=100&columns=16" alt="OLITHM series contributors" />
   </a>
 </p>
 
-[系列貢獻牆](CONTRIBUTORS.md) 彙整 15 個系列與產品倉庫的開發者；每個專案 README 也有自己的即時 contrib.rocks 牆。
+The [series contributors wall](CONTRIBUTORS.md) aggregates developers across the 15 series and product repositories. Every project README also carries its own live contrib.rocks wall.
 
-- [參與貢獻](CONTRIBUTING.md)：修正連結、改善排版、補充英文翻譯、回報文件錯誤
-- [行為準則](CODE_OF_CONDUCT.md)：讓討論保持專業、友善、可協作
-- [安全性政策](SECURITY.md)：敏感問題請私下回報
-- [支援與贊助](SUPPORT.md)：取得協助、企業合作、客製技能
-- [贊助方案](SPONSORS.md)：個人贊助、企業贊助與合作方式
-- [Discussions](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions)：提問、分享作品、投票選下一批功能
+- [Contributing](CONTRIBUTING.md): fix links, improve layout, add English copy, report documentation bugs
+- [Code of Conduct](CODE_OF_CONDUCT.md): keep discussions professional, welcoming, and workable
+- [Security policy](SECURITY.md): report sensitive issues privately
+- [Support and sponsorship](SUPPORT.md): get help, discuss partnerships, request a custom skill
+- [Sponsorship options](SPONSORS.md): individual and company sponsorship
+- [Discussions](https://github.com/dirty1234dirty-dev/dirty1234dirty-dev/discussions): ask questions, share work, vote on the roadmap
 
-如果這些專案幫你省下時間，歡迎按 Star、分享給需要的人，或透過 [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) 或 [olithm.com/me](https://www.olithm.com/me)（充值額度可同時用於 OlithmRouter 中轉，也視為贊助） 支持後續維護。
+If these projects save you time, star them, share them with someone who needs them, or support maintenance through [Buy Me a Coffee](https://buymeacoffee.com/dirty1234dj) or [olithm.com/me](https://www.olithm.com/me) (credit top-ups are usable through the OlithmRouter relay and count as sponsorship).
 <!-- community:end -->
 
-## 聯絡
+## Contact
 
-- **官網**：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
-- **GitHub**：[@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
-- **合作 / 客服**：[www.olithm.com/support](https://www.olithm.com/support)
-- **儲值**：[www.olithm.com](https://www.olithm.com/)（支付寶 / 微信 / 加密貨幣 / Pay by Card）
-- **邀請返現**：[www.olithm.com/invite](https://www.olithm.com/invite)
-- **開源授權**：Mousai Atelier 系列以 MIT 釋出；請保留授權聲明。
-
----
-
-<a id="english"></a>
-
-## English
-
-OLITHM is an independent studio building **agent skills, LLM tooling, and cross-platform software**.
-
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key and one Base URL** for GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. A single domain speaks the OpenAI, Anthropic, and Gemini protocols natively, so Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line. Stable groups hold a 99%+ availability rate, failover only triggers on real upstream errors, models are never silently downgraded, and usage is metered and itemised. [Register](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router).
-
-**Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and MIT license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
-
-The product side includes **OlithmRouter** (a unified LLM API gateway for OpenAI, Anthropic and Gemini protocols), **OL网盘助手** (no-login cloud-drive direct-link downloader), **Multi-Function Downloader** (cross-platform high-speed downloader), and **OLAPI Connect** (one-click client for Codex, Claude Code, Gemini CLI and OpenCode).
-
-Start with [Metis Foundry](https://github.com/dirty1234dirty-dev/metis-foundry) if you want to turn a workflow into a skill, or visit [olithm.com](https://olithm.com/) for the products and services.
+- **Website**: [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
+- **GitHub**: [@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
+- **Support / partnerships**: [www.olithm.com/support](https://www.olithm.com/support)
+- **Top up**: [www.olithm.com](https://www.olithm.com/) (Alipay / WeChat Pay / crypto / Pay by Card)
+- **Referral cashback**: [www.olithm.com/invite](https://www.olithm.com/invite)
+- **Open-source license**: Mousai Atelier is released under MIT; keep the license notice.
 
 
 <details>
