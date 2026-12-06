@@ -41,7 +41,7 @@
   </a>
 </div>
 
-**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Codex, Claude Code, Gemini CLI, OpenCode, OpenClaw, CC-Switch, and other clients connect by **changing one line of Base URL**; your existing code stays as it is.
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Welfare groups go from **0.01×** the official price; mainstream models on the low-price and stable channels commonly cost 20–50% of official. Codex, Claude Code, Gemini CLI, OpenCode, OpenClaw, CC-Switch, and other clients connect by **changing one line of Base URL**; your existing code stays as it is.
 
 > **New here?** [Create an account](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) (billed in USD, no minimum spend, balance never expires) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router) → pick a group and model in the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router). Prefer not to configure by hand? Download [OlithmRouter Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect) for one-click setup.
 
@@ -52,7 +52,7 @@
 | **Models are never downgraded** | Requests reach verified upstreams directly; models are never silently swapped |
 | **Privacy protection** | API keys, private key blocks, email addresses, phone numbers, bank cards, ID numbers, and IPs are replaced with placeholders before reaching the upstream and restored in the reply |
 | **Transparent billing** | Cache hits are billed at the cache price; unit price, group multiplier, and actual charge are itemised in the usage log and exportable as CSV |
-| **Low-price and stable channels** | Low-price groups run on bulk channels; stable groups sit behind several vendors. Mainstream models commonly cost 20–50% of the official price; see the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for live prices |
+| **Low-price and stable channels** | Welfare groups go from **0.01×** the official price; low-price groups run on bulk channels and stable groups sit behind several vendors, with mainstream models commonly costing 20–50% of the official price. See the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for live prices |
 | **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
 | **Team and key governance** | Per-member monthly quotas with automatic blocking, centrally issued team keys, and per-key spending caps, time-window caps, concurrency caps, and IP lists |
 
@@ -124,8 +124,6 @@ Ten independent, auto-triggering Agent Skills. Separately, each one installs, ru
 |---|---|---|
 | **OlithmRouter** | Unified LLM API gateway: OpenAI, Anthropic, and Gemini protocols through one key. | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
 | **OlithmRouter Connect** | One-click Windows client that connects OlithmRouter to Codex, Claude Code, Gemini CLI, and OpenCode. | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
-| **OLpan Downloader** | No-login, no-speed-limit cloud-drive direct-link downloader for Windows and Android. | [GitHub](https://github.com/dirty1234dirty-dev/OLpanDownloader-release) |
-| **Multi-Function Downloader** | Cross-platform high-speed downloader for YouTube, Bilibili, TikTok, and direct links. | [GitHub](https://github.com/dirty1234dirty-dev/OLdownloader) |
 
 ## Currently building
 
@@ -181,9 +179,9 @@ If these projects save you time, star them, share them with someone who needs th
 <details>
 <summary>🔎 關鍵詞索引 / Keyword index（點開展開 · for search engines）</summary>
 
-**中文**：便宜API · 廉价API · API中转站 · AI中转站 · 大模型API · LLM API · OpenAI中转 · ChatGPT中转 · Claude中转 · Gemini中转 · DeepSeek中转 · GPT API · Claude API · Claude Code 镜像 · Codex 镜像 · Gemini CLI 中转 · OpenAI 反向代理 · 免翻墙API · 国内可用API · 台湾API · 香港API · AI网关 · API网关 · 统一入口 · 一个Key调用所有模型 · 按量计费 · 缓存计费 · 阶梯计价 · 稳定不掉线 · 自动切换 · 高可用 · 用量日志 · 团队预算 · 网盘下载 · 网盘直链 · 百度网盘不限速 · 夸克网盘下载 · 迅雷链接解析 · 天翼云盘 · 阿里云盘直链 · 123云盘 · 城通网盘 · UC网盘 · 联通云盘 · 在线播放 · 多功能下载器 · YouTube下载 · B站下载 · TikTok下载 · Agent Skill · 技能工程 · 提示词工程
+**中文**：便宜API · 廉价API · API中转站 · AI中转站 · 大模型API · LLM API · OpenAI中转 · ChatGPT中转 · Claude中转 · Gemini中转 · DeepSeek中转 · GPT API · Claude API · Claude Code 镜像 · Codex 镜像 · Gemini CLI 中转 · OpenAI 反向代理 · 免翻墙API · 国内可用API · 台湾API · 香港API · AI网关 · API网关 · 统一入口 · 一个Key调用所有模型 · 按量计费 · 缓存计费 · 阶梯计价 · 0.01倍率 · 福利分组 · 稳定不掉线 · 自动切换 · 高可用 · 用量日志 · 团队预算 · Agent Skill · 技能工程 · 提示词工程
 
-**English**: cheap api · cheap llm api · cheap openai api · cheap claude api · budget llm · affordable llm api · llm api gateway · ai gateway · openai proxy · openai reverse proxy · claude proxy · gemini proxy · deepseek api · claude api · openai-compatible endpoint · api relay · api aggregator · multi-provider llm · pay-as-you-go llm · prompt caching · streaming api · stable llm api · llm api china · no-vpn llm · codex proxy · claude code proxy · claude code mirror · gemini cli proxy · opencode · api for agents · agent skills · claude code skills · codex skills · skill engineering · prompt engineering · netdisk downloader · baidu pan downloader · quark downloader · xunlei link parser · direct link parser · unlimited speed download · multi-function downloader · youtube downloader · bilibili downloader · tiktok downloader
+**English**: cheap api · cheap llm api · cheap openai api · cheap claude api · budget llm · affordable llm api · llm api gateway · ai gateway · openai proxy · openai reverse proxy · claude proxy · gemini proxy · deepseek api · claude api · openai-compatible endpoint · api relay · api aggregator · multi-provider llm · pay-as-you-go llm · prompt caching · streaming api · stable llm api · llm api china · no-vpn llm · codex proxy · claude code proxy · claude code mirror · gemini cli proxy · opencode · api for agents · agent skills · claude code skills · codex skills · skill engineering · prompt engineering
 
 </details>
 
