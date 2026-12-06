@@ -19,6 +19,61 @@
 
 ---
 
+<a id="olithmrouter"></a>
+
+## OlithmRouter · Unified LLM API Gateway
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-hero-dark.png">
+      <img src="assets/router-hero-light.png" alt="OlithmRouter — unified LLM API gateway: one key for GPT, Claude, and Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key, one Base URL**. A single domain speaks the **OpenAI, Anthropic, and Gemini** protocols natively and serves GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, MiniMax, and more, plus image and speech models. Codex, Claude Code, Gemini CLI, OpenCode, OpenClaw, CC-Switch, and other clients connect by **changing one line of Base URL**; your existing code stays as it is.
+
+> **New here?** [Create an account](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) (billed in USD, no minimum spend, balance never expires) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router) → pick a group and model in the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router). Prefer not to configure by hand? Download [OlithmRouter Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect) for one-click setup.
+
+| Highlight | What it means |
+| --- | --- |
+| **Three protocols, one entry point** | OpenAI `/v1`, Anthropic `/v1/messages`, and Gemini `/v1beta` on a single domain; the gateway translates between them |
+| **99%+ availability on stable groups** | Multiple providers rotate as backup; failover triggers only on real upstream errors (disconnects, error responses, total timeouts). A slow first token is not a reason to switch, so long context is never thrown away |
+| **Models are never downgraded** | Requests reach verified upstreams directly; models are never silently swapped |
+| **Privacy protection** | API keys, private key blocks, email addresses, phone numbers, bank cards, ID numbers, and IPs are replaced with placeholders before reaching the upstream and restored in the reply |
+| **Transparent billing** | Cache hits are billed at the cache price; unit price, group multiplier, and actual charge are itemised in the usage log and exportable as CSV |
+| **Low-price and stable channels** | Low-price groups run on bulk channels; stable groups sit behind several vendors. Mainstream models commonly cost 20–50% of the official price; see the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for live prices |
+| **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
+| **Team and key governance** | Per-member monthly quotas with automatic blocking, centrally issued team keys, and per-key spending caps, time-window caps, concurrency caps, and IP lists |
+
+```bash
+# OpenAI-compatible: Codex, OpenAI SDKs, and compatible clients (macOS / Linux)
+export OPENAI_BASE_URL="https://hk.olithm.com/v1"
+export OPENAI_API_KEY="sk-..."
+
+# Claude Code
+export ANTHROPIC_BASE_URL="https://hk.olithm.com"
+export ANTHROPIC_AUTH_TOKEN="sk-..."
+
+# Gemini CLI (native /v1beta)
+export GOOGLE_GEMINI_BASE_URL="https://hk.olithm.com/v1beta"
+export GEMINI_API_KEY="sk-..."
+```
+
+Full setup guides (PowerShell, Python, TypeScript, Go, Java, Rust, PHP, Ruby, OpenCode, CC-Switch, OpenClaw) are in the [API docs](https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router).
+
+<p align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/website-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/models-live%20pricing-2EA043?style=for-the-badge" alt="Model catalog"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/API%20docs-get%20started-0A84FF?style=for-the-badge" alt="API docs"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img src="https://img.shields.io/badge/Windows%20client-one--click%20setup-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download client"></a>
+  <a href="https://www.olithm.com/invite"><img src="https://img.shields.io/badge/referrals-cashback-8B5CF6?style=for-the-badge" alt="Invite and earn"></a>
+</p>
+
+---
+
+
 ## About OLITHM
 
 I am OLITHM, an independent developer. I work on three things:
@@ -57,9 +112,9 @@ Ten independent, auto-triggering Agent Skills. Separately, each one installs, ru
 | Product | One line | Entry |
 |---|---|---|
 | **OlithmRouter** | Unified LLM API gateway: OpenAI, Anthropic, and Gemini protocols through one key. | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
+| **OlithmRouter Connect** | One-click Windows client that connects OlithmRouter to Codex, Claude Code, Gemini CLI, and OpenCode. | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
 | **OLpan Downloader** | No-login, no-speed-limit cloud-drive direct-link downloader for Windows and Android. | [GitHub](https://github.com/dirty1234dirty-dev/OLpanDownloader-release) |
 | **Multi-Function Downloader** | Cross-platform high-speed downloader for YouTube, Bilibili, TikTok, and direct links. | [GitHub](https://github.com/dirty1234dirty-dev/OLdownloader) |
-| **OlithmRouter Connect** | One-click connection from OlithmRouter to Codex, Claude Code, Gemini CLI, and OpenCode. | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
 
 ## Currently building
 
@@ -86,6 +141,8 @@ Ten independent, auto-triggering Agent Skills. Separately, each one installs, ru
 - **Website**: [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
 - **GitHub**: [@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
 - **Support / partnerships**: [www.olithm.com/support](https://www.olithm.com/support)
+- **Top up**: [www.olithm.com](https://www.olithm.com/) (Alipay / WeChat Pay / crypto / Pay by Card)
+- **Referral cashback**: [www.olithm.com/invite](https://www.olithm.com/invite)
 - **Open-source license**: Mousai Atelier is released under MIT; keep the license notice.
 
 ---

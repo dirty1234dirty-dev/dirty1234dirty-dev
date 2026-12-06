@@ -18,10 +18,65 @@
 </p>
 
 <p align="center">
-  <a href="#繁體中文">繁體中文</a> · <a href="#mousai-atelier--十個-agent-skills">Mousai Atelier</a> · <a href="#english">English</a>
+  <a href="#olithmrouter">OlithmRouter</a> · <a href="#繁體中文">繁體中文</a> · <a href="#mousai-atelier--十個-agent-skills">Mousai Atelier</a> · <a href="#english">English</a>
 </p>
 
 ---
+
+<a id="olithmrouter"></a>
+
+## OlithmRouter · 統一 LLM API 中轉站
+
+<div align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/router-hero-dark.png">
+      <img src="assets/router-hero-light.png" alt="OlithmRouter — 統一 LLM API 中轉站：一個 Key 接入 GPT、Claude、Gemini" width="100%">
+    </picture>
+  </a>
+</div>
+
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** 是 OLITHM 自營的統一 LLM API 中轉站：**一個 API Key、一個 Base URL**，同一個域名原生支援 **OpenAI、Anthropic、Gemini** 三種協議，接入 GPT、Claude、Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 等模型，以及生圖與語音模型。Codex、Claude Code、Gemini CLI、OpenCode、OpenClaw、CC-Switch 等客戶端，**只改一行 Base URL** 就能接入，既有程式碼不動。
+
+> **第一次使用**：[註冊帳號](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [儲值](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router)（美元計費、無最低消費、餘額不過期）→ [取得 API Key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router) → 到[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router)選分組與模型。不想手動設定，就下載 [OlithmRouter Connect](https://github.com/dirty1234dirty-dev/OLAPIConnect) 一鍵配置。
+
+| 特點 | 說明 |
+| --- | --- |
+| **三協議，一個入口** | OpenAI `/v1`、Anthropic `/v1/messages`、Gemini `/v1beta` 在同一個域名上，網關自動互轉 |
+| **穩定分組可用率 99%+** | 多供應商輪換兜底；只有上游真出錯（斷線、報錯、總超時）才切換，首字慢不換、不丟長上下文 |
+| **模型絕不降級** | 請求直達已驗證上游，絕不靜默替換模型 |
+| **隱私保護** | API 金鑰、私鑰塊、郵箱、手機號、銀行卡、身分證號與 IP 在送往上游前換成佔位符，回覆時在網關還原 |
+| **計費透明** | 快取命中只收快取價；單價、分組倍率、實際扣費逐條寫入用量日誌，可匯出 CSV |
+| **低價與穩定雙通道** | 低價渠道走批量通道、穩定渠道掛多家廠商；主流模型常見為官方價 2–5 折，即時價格見[模型廣場](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) |
+| **隨充隨用** | 美元計費、無最低消費、無月費、餘額不過期；支付寶 / 微信 / 加密貨幣 / Pay by Card |
+| **團隊與金鑰治理** | 成員月度額度與超額攔截、團隊金鑰集中分發；單把金鑰可設消費上限、時間窗上限、並發上限與 IP 名單 |
+
+```bash
+# OpenAI 相容：Codex、OpenAI SDK 與各類相容客戶端（macOS / Linux）
+export OPENAI_BASE_URL="https://hk.olithm.com/v1"
+export OPENAI_API_KEY="sk-..."
+
+# Claude Code
+export ANTHROPIC_BASE_URL="https://hk.olithm.com"
+export ANTHROPIC_AUTH_TOKEN="sk-..."
+
+# Gemini CLI（Gemini 原生 /v1beta）
+export GOOGLE_GEMINI_BASE_URL="https://hk.olithm.com/v1beta"
+export GEMINI_API_KEY="sk-..."
+```
+
+完整接入方式（PowerShell、Python、TypeScript、Go、Java、Rust、PHP、Ruby、OpenCode、CC-Switch、OpenClaw）見 [API 文檔](https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router)。
+
+<p align="center">
+  <a href="https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/%E5%AE%98%E7%B6%B2-olithm.com-4F9DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官網"></a>
+  <a href="https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E5%BB%A3%E5%A0%B4-%E5%8D%B3%E6%99%82%E5%83%B9%E6%A0%BC-2EA043?style=for-the-badge" alt="模型廣場"></a>
+  <a href="https://olithm.com/docs?utm_source=github&utm_medium=profile&utm_campaign=router"><img src="https://img.shields.io/badge/API%20%E6%96%87%E6%AA%94-%E6%8E%A5%E5%85%A5%E6%95%99%E5%AD%B8-0A84FF?style=for-the-badge" alt="API 文檔"></a>
+  <a href="https://github.com/dirty1234dirty-dev/OLAPIConnect/releases/latest"><img src="https://img.shields.io/badge/Windows%20%E5%AE%A2%E6%88%B6%E7%AB%AF-%E4%B8%80%E9%8D%B5%E9%85%8D%E7%BD%AE-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="下載客戶端"></a>
+  <a href="https://www.olithm.com/invite"><img src="https://img.shields.io/badge/%E9%82%80%E8%AB%8B%E8%BF%94%E7%8F%BE-%E6%8E%A8%E5%BB%A3%E5%88%86%E6%88%90-8B5CF6?style=for-the-badge" alt="邀請返現"></a>
+</p>
+
+---
+
 
 <a id="繁體中文"></a>
 
@@ -63,9 +118,9 @@
 | 產品 | 一句話 | 入口 |
 |---|---|---|
 | **OlithmRouter** | 統一 LLM API 中轉：OpenAI / Anthropic / Gemini 三協議，一個 Key 接入。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router) |
-| **OL网盘助手** | 免帳號、不限速的網盤直鏈解析與下載器；Windows / Android。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=olpan) |
-| **Multi-Function Downloader** | 跨平台高速下載器：YouTube / Bilibili / TikTok、多連線加速。 | [olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=downloader) |
-| **OLAPI Connect** | 一鍵把 OlithmRouter 接入 Codex / Claude Code / Gemini CLI / OpenCode。 | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
+| **OlithmRouter Connect** | 一鍵把 OlithmRouter 接入 Codex / Claude Code / Gemini CLI / OpenCode 的 Windows 客戶端。 | [GitHub](https://github.com/dirty1234dirty-dev/OLAPIConnect) |
+| **OL网盘助手** | 免帳號、不限速的網盤直鏈解析與下載器；Windows / Android。 | [GitHub](https://github.com/dirty1234dirty-dev/OLpanDownloader-release) |
+| **Multi-Function Downloader** | 跨平台高速下載器：YouTube / Bilibili / TikTok、多連線加速。 | [GitHub](https://github.com/dirty1234dirty-dev/OLdownloader) |
 
 ## 正在做
 
@@ -92,6 +147,8 @@
 - **官網**：[olithm.com](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=contact)
 - **GitHub**：[@dirty1234dirty-dev](https://github.com/dirty1234dirty-dev)
 - **合作 / 客服**：[www.olithm.com/support](https://www.olithm.com/support)
+- **儲值**：[www.olithm.com](https://www.olithm.com/)（支付寶 / 微信 / 加密貨幣 / Pay by Card）
+- **邀請返現**：[www.olithm.com/invite](https://www.olithm.com/invite)
 - **開源授權**：Mousai Atelier 系列以 MIT 釋出；請保留授權聲明。
 
 ---
@@ -101,6 +158,8 @@
 ## English
 
 OLITHM is an independent studio building **agent skills, LLM tooling, and cross-platform software**.
+
+**[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key and one Base URL** for GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. A single domain speaks the OpenAI, Anthropic, and Gemini protocols natively, so Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line. Stable groups hold a 99%+ availability rate, failover only triggers on real upstream errors, models are never silently downgraded, and usage is metered and itemised. [Register](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router).
 
 **Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and MIT license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
 
