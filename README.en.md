@@ -47,6 +47,8 @@
 | **Pay as you go** | Billed in USD with no minimum spend, no monthly fee, and a balance that never expires; Alipay / WeChat Pay / crypto / Pay by Card |
 | **Team and key governance** | Per-member monthly quotas with automatic blocking, centrally issued team keys, and per-key spending caps, time-window caps, concurrency caps, and IP lists |
 
+**Model families on the platform**: GPT-6.1 (Sol / Terra / Astra) and GPT-6.2 Astra, GPT-6 Luna, Claude Opus / Sonnet / Haiku 5.5 and Claude Fable 5, Gemini 3 / 3.5 / 3.6 / 4, Grok 4.5–4.7, DeepSeek V4 / V4.1, Kimi K3.1, GLM 5.2 / 5.3, MiniMax M3, plus image generation (Flux, GPT Image) and TTS models; see the [model catalog](https://olithm.com/models?utm_source=github&utm_medium=profile&utm_campaign=router) for the full list and live prices.
+
 ```bash
 # OpenAI-compatible: Codex, OpenAI SDKs, and compatible clients (macOS / Linux)
 export OPENAI_BASE_URL="https://hk.olithm.com/v1"
@@ -144,6 +146,17 @@ Ten independent, auto-triggering Agent Skills. Separately, each one installs, ru
 - **Top up**: [www.olithm.com](https://www.olithm.com/) (Alipay / WeChat Pay / crypto / Pay by Card)
 - **Referral cashback**: [www.olithm.com/invite](https://www.olithm.com/invite)
 - **Open-source license**: Mousai Atelier is released under MIT; keep the license notice.
+
+
+<details>
+<summary>🔎 關鍵詞索引 / Keyword index（點開展開 · for search engines）</summary>
+
+**中文**：便宜API · 廉价API · API中转站 · AI中转站 · 大模型API · LLM API · OpenAI中转 · ChatGPT中转 · Claude中转 · Gemini中转 · DeepSeek中转 · GPT API · Claude API · Claude Code 镜像 · Codex 镜像 · Gemini CLI 中转 · OpenAI 反向代理 · 免翻墙API · 国内可用API · 台湾API · 香港API · AI网关 · API网关 · 统一入口 · 一个Key调用所有模型 · 按量计费 · 缓存计费 · 阶梯计价 · 稳定不掉线 · 自动切换 · 高可用 · 用量日志 · 团队预算 · 网盘下载 · 网盘直链 · 百度网盘不限速 · 夸克网盘下载 · 迅雷链接解析 · 天翼云盘 · 阿里云盘直链 · 123云盘 · 城通网盘 · UC网盘 · 联通云盘 · 在线播放 · 多功能下载器 · YouTube下载 · B站下载 · TikTok下载 · Agent Skill · 技能工程 · 提示词工程
+
+**English**: cheap api · cheap llm api · cheap openai api · cheap claude api · budget llm · affordable llm api · llm api gateway · ai gateway · openai proxy · openai reverse proxy · claude proxy · gemini proxy · deepseek api · claude api · openai-compatible endpoint · api relay · api aggregator · multi-provider llm · pay-as-you-go llm · prompt caching · streaming api · stable llm api · llm api china · no-vpn llm · codex proxy · claude code proxy · claude code mirror · gemini cli proxy · opencode · api for agents · agent skills · claude code skills · codex skills · skill engineering · prompt engineering · netdisk downloader · baidu pan downloader · quark downloader · xunlei link parser · direct link parser · unlimited speed download · multi-function downloader · youtube downloader · bilibili downloader · tiktok downloader
+
+</details>
+
 
 ---
 
