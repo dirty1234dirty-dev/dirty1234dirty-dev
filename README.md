@@ -2,6 +2,8 @@
   <img src="assets/profile-banner.png" alt="OLITHM — Agent Skills, LLM Tooling, Cross-platform Software" width="100%">
 </div>
 
+<p align="center"><a href="README.en.md">English</a> · <b>繁體中文</b></p>
+
 <h1 align="center">OLITHM</h1>
 
 <p align="center">
