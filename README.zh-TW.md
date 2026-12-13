@@ -109,7 +109,7 @@ export GEMINI_API_KEY="sk-..."
   </a>
 </div>
 
-十個獨立、可自動觸發的 Agent Skills。拆開，每個都能單獨安裝、單獨使用、單獨發布；合起來，是一套從靈感到交付的工作台。全部 MIT 授權。
+十個獨立、可自動觸發的 Agent Skills。拆開，每個都能單獨安裝、單獨使用、單獨發布；合起來，是一套從靈感到交付的工作台。全部 AGPL-3.0 授權。
 
 | # | 專案 | 交付什麼 | 你會說 |
 |---|---|---|---|
@@ -179,7 +179,7 @@ export GEMINI_API_KEY="sk-..."
 - **合作 / 客服**：[www.olithm.com/support](https://www.olithm.com/support)
 - **儲值**：[www.olithm.com](https://www.olithm.com/)（支付寶 / 微信 / 加密貨幣 / Pay by Card）
 - **邀請返現**：[www.olithm.com/invite](https://www.olithm.com/invite)
-- **開源授權**：Mousai Atelier 系列以 MIT 釋出；請保留授權聲明。
+- **開源授權**：Mousai Atelier 系列以 AGPL-3.0 釋出；請保留授權聲明，並在將修改版作為網路服務提供時提供對應原始碼。
 
 ---
 
@@ -191,7 +191,7 @@ OLITHM is an independent studio building **agent skills, LLM tooling, and cross-
 
 **[OlithmRouter](https://olithm.com/?utm_source=github&utm_medium=profile&utm_campaign=router)** is our own unified LLM API gateway: **one API key and one Base URL** for GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, and more. A single domain speaks the OpenAI, Anthropic, and Gemini protocols natively, so Codex, Claude Code, Gemini CLI, and OpenCode connect by changing one line. Stable groups hold a 99%+ availability rate, failover only triggers on real upstream errors, models are never silently downgraded, and usage is metered and itemised. [Register](https://olithm.com/login?utm_source=github&utm_medium=profile&utm_campaign=router) → [top up](https://olithm.com/wallet?utm_source=github&utm_medium=profile&utm_campaign=router) → [get an API key](https://olithm.com/keys?utm_source=github&utm_medium=profile&utm_campaign=router).
 
-**Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and MIT license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
+**Mousai Atelier** is a collection of ten standalone, auto-triggering Agent Skills. Each project ships its own `SKILL.md`, human-readable guide, method references, examples, demo image and 15-second video, and AGPL-3.0 license. They work independently; install only the one you need. Topics cover motion direction, 2D games, academic writing, research figures, content, visual design, character art, developer workflows, DCC/3D, and skill engineering.
 
 The product side includes **OlithmRouter** (a unified LLM API gateway for OpenAI, Anthropic and Gemini protocols) and **OlithmRouter Connect** (a one-click Windows client for Codex, Claude Code, Gemini CLI and OpenCode).
 

@@ -103,7 +103,7 @@ I am OLITHM, an independent developer. I work on three things:
   </a>
 </div>
 
-Ten independent, auto-triggering Agent Skills. Separately, each one installs, runs, and ships on its own. Together, they form a workbench from idea to delivery. All ten are MIT-licensed.
+Ten independent, auto-triggering Agent Skills. Separately, each one installs, runs, and ships on its own. Together, they form a workbench from idea to delivery. All ten are AGPL-3.0-licensed.
 
 | # | Project | What it delivers | You might say |
 |---|---|---|---|
@@ -173,7 +173,7 @@ If these projects save you time, star them, share them with someone who needs th
 - **Support / partnerships**: [www.olithm.com/support](https://www.olithm.com/support)
 - **Top up**: [www.olithm.com](https://www.olithm.com/) (Alipay / WeChat Pay / crypto / Pay by Card)
 - **Referral cashback**: [www.olithm.com/invite](https://www.olithm.com/invite)
-- **Open-source license**: Mousai Atelier is released under MIT; keep the license notice.
+- **Open-source license**: Mousai Atelier is released under AGPL-3.0; keep the license notice and provide corresponding source when you offer a modified version as a network service.
 
 
 ## Star history
